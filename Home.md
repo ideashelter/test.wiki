@@ -87,4 +87,4 @@ $$ \sum_{i=0}^{n}i^2 $$ 表示
 
 $\sum_{i=0}^N\int_{a}^{b}g(t,i)\text{d}t$
 
-<img src="http://chart.googleapis.com/chart?cht=tx&chl=\Large    x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" style="border:none;">
+<img src="http://chart.googleapis.com/chart?cht=tx&chl=\Large%20%20\sum_{i=0}^N\int_{a}^{b}g(t,i)\text{d}t" style="border:none;">
